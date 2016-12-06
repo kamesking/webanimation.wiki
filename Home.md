@@ -1,1 +1,1 @@
-![Alt Text](https://github.com/{kamesking}/{repo}/raw/master/path/webanimation/1.gif/)Welcome to the webanimation wiki!
+![1](https://github.com/kamesking/webanimation/blob/master/1.gif)Welcome to the webanimation wiki!
