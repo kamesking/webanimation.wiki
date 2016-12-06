@@ -1,1 +1,1 @@
-![](webanimation/1.gif)![1](webanimation/1.gif)Welcome to the webanimation wiki!
+![Alt Text](https://github.com/{user}/{repo}/raw/master/path/to/1.gif)Welcome to the webanimation wiki!
